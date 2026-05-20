@@ -1,0 +1,33 @@
+# Datasets and raw data folders
+/data/
+*.zip
+*.tar
+*.tar.gz
+*.csv
+*.mat
+*.jpg
+*.jpeg
+*.png
+
+# PyTorch Model Weights & Checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Jupyter Notebook environment
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
