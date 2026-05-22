@@ -1,0 +1,6 @@
+data/
+*.tgz
+*.mat
+*.jpg
+.ipynb_checkpoints/
+
